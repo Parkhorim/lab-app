@@ -1,0 +1,81 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", "Noto Sans KR", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", "Noto Sans KR", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html,
+  body {
+    font-family: var(--font-sans);
+    background-color: #f8fafc;
+    color: #0f172a;
+  }
+
+  button:focus-visible,
+  input[type="range"]:focus-visible {
+    outline: 2px solid #0284c7;
+    outline-offset: 2px;
+  }
+}
+
+/* Custom accessible heat energy slider */
+.heat-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+.heat-slider::-webkit-slider-runnable-track {
+  height: 16px;
+  border-radius: 9999px;
+  background: transparent;
+}
+
+.heat-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 28px;
+  height: 28px;
+  margin-top: -6px;
+  border-radius: 9999px;
+  background: #ffffff;
+  border: 3px solid var(--thumb-color, #0284c7);
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.2);
+  transition: transform 150ms cubic-bezier(0.16, 1, 0.3, 1), border-color 150ms ease;
+}
+
+.heat-slider:hover::-webkit-slider-thumb,
+.heat-slider:active::-webkit-slider-thumb {
+  transform: scale(1.1);
+}
+
+.heat-slider::-moz-range-track {
+  height: 16px;
+  border-radius: 9999px;
+  background: transparent;
+}
+
+.heat-slider::-moz-range-thumb {
+  width: 28px;
+  height: 28px;
+  border-radius: 9999px;
+  background: #ffffff;
+  border: 3px solid var(--thumb-color, #0284c7);
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.2);
+  transition: transform 150ms cubic-bezier(0.16, 1, 0.3, 1), border-color 150ms ease;
+}
+
+.heat-slider:hover::-moz-range-thumb,
+.heat-slider:active::-moz-range-thumb {
+  transform: scale(1.1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

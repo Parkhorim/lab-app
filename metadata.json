@@ -1,0 +1,6 @@
+{
+  "name": "물의 상태 변화 시뮬레이션",
+  "description": "중학교 1학년 과학 수업을 위해 가한 열량에 따른 물(얼음–물–수증기, 1기압)의 온도 변화와 입자 운동을 한 화면에 시각화하는 인터랙티브 시뮬레이션 앱",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
