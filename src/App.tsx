@@ -189,7 +189,7 @@ export default function App() {
       {/* Three-Zone Single-Row Top Bar (preserved intact) */}
       <header className="h-14 shrink-0 bg-white border-b border-[#E2E8F0] px-5 lg:px-7 flex items-center justify-between gap-6">
         <span className="text-lg font-bold tracking-tight text-[#0F172A] whitespace-nowrap shrink-0">
-          물의 상태 변화
+          입자 실험실
         </span>
 
         <nav
